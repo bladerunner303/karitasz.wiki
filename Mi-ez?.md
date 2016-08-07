@@ -1,4 +1,4 @@
-# 1. Mi ez?
+# Mi ez?
 
 A Karitasz egy a jótékonysági szervezetek folyamat támogatására létrejött rendszer, amely GPLv3 licenc mellett használható bárki számára. 
 
