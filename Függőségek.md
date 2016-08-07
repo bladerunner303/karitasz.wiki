@@ -1,6 +1,7 @@
 A rendszer mint a világ bármely rendszere különböző szinten függ néhány külső fejlesztésű könyvtártól/keretrendszertől. Ezek: 
  
-1.PHP 5.5, 5.6
+1.PHP 5.5, 5.6 
+
 A PHP a használt futtató környezet
 2.MySQL, MariaDB 5.6
 A kettő közül az egyikre van szükség, mivel a kódban több helyen MySQL függő szintakszis van. (konkatálás) 
