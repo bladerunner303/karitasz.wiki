@@ -1,6 +1,4 @@
-# Mi ez?
-
-A Karitasz egy a jótékonysági szervezetek folyamat támogatására létrejött rendszer, amely GPLv3 licenc mellett használható bárki számára. 
+A Karitasz rendszer egy a jótékonysági szervezetek folyamat támogatására létrejött rendszer, amely GPLv3 licenc mellett használható bárki számára. 
 
 A rendszert igyekeztünk általánosra készíteni, de alapvetően a Budapesti Szent Erzsébet Karitász szervezet folyamataira lett optimalizálva. 
 
