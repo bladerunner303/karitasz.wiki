@@ -12,3 +12,4 @@ No | Függőség | Verzió | Leírása
 7.|Simpletest|1.1.0|PHP unit teszteléshez használt
 8.|Curl| | PHP unit teszteléshez használt (szerviz hívásokhoz) 
 9.|GNOME iconset | |Rendszerben megjelenő iconok
+10.|Pure table|0.6.0|Néhány kissebb táblázat css design-ja. 
