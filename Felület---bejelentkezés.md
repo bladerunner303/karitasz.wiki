@@ -1,0 +1,3 @@
+A rendszer elérni bejelentkezés után lehet. Bármely oldalt megnyitva, vagy az index.php-ra lépve is a rendszer a felhasználót a login.php-ra irányítja át. Így meg kell adni a felhasználó név jelszó párost a bejelentkezéshez. Ha ezek helyesek a rendszer a felhasználót a customer.php-ra, az ügyfél kezelő oldalra irányítja át. 
+
+A rendszer védekezik az un. brute force támadás ellen. Korlátozva van a sikertelen bejelentkezések száma. Ez a web.xml-ben a THE_NUMBER_OF_ENTRY_ATTEMPTS paraméterben megadható, hogy egy óra alatt hány sikertelen bejelentkezést fogadjon el a rendszer. 
