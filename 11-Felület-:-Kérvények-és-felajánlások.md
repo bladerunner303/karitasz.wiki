@@ -33,4 +33,4 @@ A megjelenő találati listában kiválasztás funkcióval (zöld pipa ikon) leh
 
 A rendszer jelenleg ki szűri azokat is amiket az adott kérvény/felajánlás esetében már hozzárendeltek, de még nem mentettek el, illetve nem enged többet felvenni mint amennyi elemet felvettek a mennyiség mezőben. 
 
-A felajánlott tételek esetében 
+A rendszer csak az első 10 felajánlást dobja fel. A sorrend a kérvény/felajánlásban szereplő ügyfél minősítése, illetve a létrehozás ideje alapján történik. (Tehát előre kerülnek a kiemelt minősítésű ügyfelek és a régebbi tételek)
