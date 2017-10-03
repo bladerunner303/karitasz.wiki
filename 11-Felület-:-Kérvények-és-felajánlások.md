@@ -28,3 +28,9 @@ A megadott típus azonosító 2 és 18 karakter közötti hosszúságú lehet (c
 
 Típus direkt módosítására, törlésére jelenleg nincs lehetőség, viszont a rendszer új típus rögzítésekor törli azokat amelyek semmilyen kérvény/felajánlás elemhez nincsenek hozzárendelve. Tehát ha a felhasználó elírja a típust akkor azt úgy tudja javítani, hogy nem rendeli hozzá a kérvényhez/felajánláshoz, hanem a javított formában rögzíti a típust. A rendszer akkor a hibásan rögzített típust automatikusan törli. 
 
+Mikor kiválasztottuk a típust a rendszer ellenőrzi, hogy milyen kérvény/felajánlás esetében várnak ugyanilyen típusú elemet. (Kérvény esetén a felajánlásokat, felajánlás esetén a kérvények között keres) 
+A megjelenő találati listában kiválasztás funkcióval (zöld pipa ikon) lehet az adott elemhez rendelni a kérvényt felajánlást. 
+
+A rendszer jelenleg ki szűri azokat is amiket az adott kérvény/felajánlás esetében már hozzárendeltek, de még nem mentettek el, illetve nem enged többet felvenni mint amennyi elemet felvettek a mennyiség mezőben. 
+
+A felajánlott tételek esetében 
