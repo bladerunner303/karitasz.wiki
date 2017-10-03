@@ -25,4 +25,7 @@ A felhasználó mondhatja azt is, hogy egyik felajánlott ügyféllel nem egyezi
 
 A részletek felületen a fentieken túl meglehet tekinteni: 
 - Az ügyfélhez tartozó kérvényeket/felajánlásokat
-- Az ügyfél adatváltozásait
+- Az ügyfél adatváltozásai
+
+További az ügyfélhez kapcsolódó funkció, hogy a rendszer az alapadatok fülön alul megjeleníti figyelmeztető szöveggel, ha az adott ügyfélnek van egy  a configban meghatározott hónapszámon belül szállított kérvénye/felajánlása. 
+A hónap szám meghatározása a MAX_REPEAT_MONTHS rendszerparaméterrel kerül beállításra a web.xml állományban. 
