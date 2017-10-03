@@ -34,3 +34,20 @@ A megjelenő találati listában kiválasztás funkcióval (zöld pipa ikon) leh
 A rendszer jelenleg ki szűri azokat is amiket az adott kérvény/felajánlás esetében már hozzárendeltek, de még nem mentettek el, illetve nem enged többet felvenni mint amennyi elemet felvettek a mennyiség mezőben. 
 
 A rendszer csak az első 10 felajánlást dobja fel. A sorrend a kérvény/felajánlásban szereplő ügyfél minősítése, illetve a létrehozás ideje alapján történik. (Tehát előre kerülnek a kiemelt minősítésű ügyfelek és a régebbi tételek)
+
+Az elem mentése után az a kérvény/felajánlás rekordhoz kerül. A felületen alúl táblázatos formában lehet megtekinteni. 
+Ebben a táblázatban van lehetőség: 
+* Az elmentett képek megtekintésére
+* Az adott elem törlésére (mentés után nem visszavonható, fizikai törlés!) 
+* Az adott elem szállítás kész státuszra állítására. ((mentés után nem visszavonható)
+* A lehetséges kérvények/felajálás elemek lekérdezése, elemhez rendelése itt is lehetséges
+
+Az idág rögzített változások csak az egész kérvény/felajánlás mentése után kerülnek eltárolásra. Ez a funkció az odlal alján jelenik meg. (merevlemezre mutató zöld nyíl ikon) 
+
+Mentéskor a rendszer ellenőrzi: 
+* felajánló, csak felajánlást. Kérvényező csak kérvényt adhat be. 
+* Van-e az ügyfélnek másik folyamatban lévő (nem befejezett státuszú) igénye (ha van akkor nem adhat be újat) 
+* Az ügyfél nem-e Tiltott státuszú (ekkor nem adhat be új kérvényt/felajánlást) 
+* Van-e az ügyfélnek configban megadott hónap számon belül szállított kérvénye. (ha van akkor figyelmeztett a rendszer, de a felhasználó ezt felülírva elvégezheti a mentést) 
+
+
