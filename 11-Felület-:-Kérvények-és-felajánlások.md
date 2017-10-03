@@ -22,5 +22,9 @@ Egy kérvény/felajánlás rekordhoz több elem is tartozhat, amit az oldal alj�
 
 Az elem felajánlás esetén tartalmazhat több kép fájlt is (gif vagy jpg formátumban). Ekkor a tallózás gomb segítégével lehet kiválasztani a fájlt, és a feltöltés gomb segítségével pedig feltölteni. 
 
-A Típus lenyíló mezővel kilehet választani a kérvény/felajánlás elem típusát. Ha olyan típusra lenne szükségünk amely még nincs felvéve a hozzáadás funkció (itt plusz jelet formáló ikon) lehet hozzáadni. Elégséges üzleti megnevezést megadni, a rendszer ebből legenerálja a szükséges fizikai azonosított is. (ékezetes karakterek, szóközök cseréjével, nagybetűsítve prefixxel szúrja be az adatbázisba) 
-Típus módosítására, törlésére jelenleg nincs lehetőség
+A Típus lenyíló mezővel kilehet választani a kérvény/felajánlás elem típusát. Ha olyan típusra lenne szükségünk amely még nincs felvéve a hozzáadás funkció (itt plusz jelet formáló ikon) lehet hozzáadni. Elégséges üzleti megnevezést megadni, a rendszer ebből legenerálja a szükséges fizikai azonosított is. (ékezetes karakterek, szóközök cseréjével, nagybetűsítve GT_ prefixxel szúrja be az adatbázisba goods_type code típusként) 
+
+A megadott típus azonosító 2 és 18 karakter közötti hosszúságú lehet (code állományba kerül és az ottani hosszúság állítja a korlátot. ) 
+
+Típus direkt módosítására, törlésére jelenleg nincs lehetőség, viszont a rendszer új típus rögzítésekor törli azokat amelyek semmilyen kérvény/felajánlás elemhez nincsenek hozzárendelve. Tehát ha a felhasználó elírja a típust akkor azt úgy tudja javítani, hogy nem rendeli hozzá a kérvényhez/felajánláshoz, hanem a javított formában rögzíti a típust. A rendszer akkor a hibásan rögzített típust automatikusan törli. 
+
