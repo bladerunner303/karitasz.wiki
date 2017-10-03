@@ -48,7 +48,8 @@ Mentéskor a rendszer ellenőrzi:
 * felajánló, csak felajánlást. Kérvényező csak kérvényt adhat be. 
 * Van-e az ügyfélnek másik folyamatban lévő (nem befejezett státuszú) igénye (ha van akkor nem adhat be újat) 
 * Az ügyfél nem-e Tiltott státuszú (ekkor nem adhat be új kérvényt/felajánlást) 
-* Van-e az ügyfélnek configban megadott hónap számon belül szállított kérvénye. (ha van akkor figyelmeztett a rendszer, de a felhasználó ezt felülírva elvégezheti a mentést) 
+* Van-e az ügyfélnek configban megadott hónap számon belül szállított kérvénye. (ha van akkor figyelmeztett a rendszer, de a felhasználó ezt felülírva elvégezheti a mentést) A hónap szám meghatározása a MAX_REPEAT_MONTHS rendszerparaméterrel kerül beállításra a web.xml állományban. 
 
 A kérvény/felajánlás módosítás felületen a szállítások fülön a rendszer megjeleníti (és semmilyen más funkcióval nem szolgál) az adott kérvény/felajánlás rekordhoz tartozó összes szállítást. 
+
 
